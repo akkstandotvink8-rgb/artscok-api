@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artscok — проверка API</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="wrap"><a class="brand" href="#"> <span class="mark">A</span> Artscok<span class="accent">.</span></a><nav><a href="#check">Проверить ключ</a><a href="#connect">Подключение</a></nav><a class="button outline" href="https://playerok.com/profile/Artscok/products" target="_blank" rel="noopener noreferrer">Playerok ↗</a></header>
+<main class="wrap">
+<section class="hero"><div><div class="tag"><span></span> OPENAI-COMPATIBLE API</div><h1>Твой доступ.<br><em>Твой баланс.</em></h1><p>Проверь API-ключ, узнай остаток токенов и подключи любимые AI-инструменты.</p><div class="actions"><a class="button primary" href="#check">Проверить ключ <b>↗</b></a><a class="button outline" href="https://playerok.com/profile/Artscok/products" target="_blank" rel="noopener noreferrer">Купить на Playerok ↗</a></div></div><div class="visual" aria-hidden="true"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="cube"><span>✳</span></div><span class="visual-caption">ARTSCOK / API ACCESS</span></div></section>
+<section id="check"><div class="section-title"><div><small>ПРОВЕРКА КЛЮЧА</small><h2>Баланс в реальном времени</h2></div><p>Введи ключ, чтобы получить данные от API.</p></div>
+<div class="panel"><div class="form-area"><div class="panel-label">⌘ &nbsp; API KEY CHECKER</div><form id="form"><label for="key">API-ключ</label><div class="input"><input id="key" type="password" placeholder="sk-..." autocomplete="off" spellcheck="false" required><button type="button" id="show">Показать</button><button type="button" id="paste">Вставить</button></div><button id="submit" class="button primary submit" type="submit">Проверить баланс <b>→</b></button></form><p class="hint">Ключ отправляется напрямую к Grace API и не сохраняется сайтом.</p></div><div class="status-area"><div class="panel-label"><span class="dot"></span> СОСТОЯНИЕ КЛЮЧА</div><h3 id="status" role="status">Ожидание проверки</h3><div class="numbers"><div><span>Остаток токенов</span><strong id="remaining">—</strong></div><div><span>Использовано</span><strong id="used">—</strong></div><div><span>Лимит токенов</span><strong id="total">—</strong></div><div><span>Остаток бюджета API</span><strong id="budget">—</strong></div></div><div class="progress"><div id="bar"></div></div><p class="hint" id="detail">Результаты появятся после проверки.</p><div id="models"></div></div></div></section>
+<section class="connect" id="connect"><div><small>ПОДКЛЮЧЕНИЕ</small><h2>Один адрес для твоих инструментов.</h2><p>Выбери OpenAI-совместимый провайдер и добавь свой ключ.</p></div><div class="endpoint"><small>BASE URL</small><code>https://graceapi.abrdns.com/v1</code><button id="copy" class="button outline">Копировать</button></div></section>
+</main><footer class="wrap">© Artscok <a href="https://playerok.com/profile/Artscok/products" target="_blank" rel="noopener noreferrer">Мой магазин на Playerok ↗</a></footer>
+</body></html>
